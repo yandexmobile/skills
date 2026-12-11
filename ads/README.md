@@ -55,8 +55,9 @@ before publishing. The InStream skill also checks the additional iOS
 ## Network access
 
 While following the skills, the agent queries Maven Central, the GitHub API,
-CocoaPods and `yastatic.net` to resolve the latest SDK version and the
-SKAdNetwork identifiers.
+CocoaPods, the Yandex Mobile Ads repository `ads.maven.yandex.net` and
+`yastatic.net` to resolve the latest SDK version and the SKAdNetwork
+identifiers.
 
 ## Important notice
 
