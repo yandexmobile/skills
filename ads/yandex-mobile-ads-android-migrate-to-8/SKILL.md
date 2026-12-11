@@ -32,6 +32,18 @@ Use latest available versions in repositories :
 - Mediation bundle: [https://repo.maven.apache.org/maven2/com/yandex/android/mobileads-mediation/](https://repo.maven.apache.org/maven2/com/yandex/android/mobileads-mediation/)
 - Mediation adapters: [https://repo.maven.apache.org/maven2/com/yandex/ads/mediation/](https://repo.maven.apache.org/maven2/com/yandex/ads/mediation/)
 
+Add the Yandex Mobile Ads repository to the project's repositories if it is not there yet:
+
+```groovy
+maven {
+    url 'https://ads.maven.yandex.net/'
+    content {
+        includeGroup 'com.yandex.android'
+        includeGroupAndSubgroups 'com.yandex.ads'
+    }
+}
+```
+
 #### STEP 1: Identify Application Package (MANDATORY - CANNOT SKIP)
 Read the app module's Gradle build script and find the `namespace` value (e.g., `"com.yandex.ads.sample"`).
 
